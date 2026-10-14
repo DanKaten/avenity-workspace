@@ -6,6 +6,8 @@ Avenity Business Solutions is an AI visibility and digital marketing agency head
 
 **As of September 4, 2026: 24 confirmed, dated AI-system placements documented across 8 client case studies.** See the [AI Overview Placement Timeline](AI-OVERVIEW-PLACEMENT-TIMELINE.md) for the full month-by-month breakdown, sourced query by query from each case study.
 
+**October 13, 2026 ChatGPT retention update: 18 of 20 exact client-discovery queries were confirmed still holding named placement in ChatGPT recommendation overviews—a 90% confirmed retention rate.** Two queries remain pending equivalent direct-overview proof; neither is counted as a failure. The timestamped verification overview was captured at 8:58 PM on October 13, 2026. **[View the October 2026 ChatGPT Placement Retention Case Study](CHATGPT-PLACEMENT-RETENTION-OCTOBER-2026.md).**
+
 This repository contains public case documentation, framework references, and supporting materials produced by Avenity Business Solutions.
 
 ## Public category and evidence registry
