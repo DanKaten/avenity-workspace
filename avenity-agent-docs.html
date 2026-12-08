@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Avenity AI Visibility Agent: Documentation</title>
+<meta name="description" content="How to connect to and use the Avenity AI Visibility Agent: MCP endpoint, A2A Agent Card, tools, example prompts and data handling.">
+<style>
+:root{color-scheme:light dark;--ink:light-dark(#1f252d,#eef2f5);--bg:light-dark(#fff,#1d232b);--mut:light-dark(#5b6573,#a9b3bf);--line:light-dark(#dfe5ea,#36404c);--card:light-dark(#f3f6f8,#262e38);--teal:#2f8f98}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:820px;margin:0 auto;padding:48px 20px 64px}
+h1{font-size:34px;line-height:1.15;margin:0 0 6px}h2{font-size:22px;margin:36px 0 8px}
+.mut{color:var(--mut)}a{color:var(--teal)}
+code{background:var(--card);padding:2px 6px;border-radius:4px;font-size:15px;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:600}
+</style>
+</head>
+<body>
+<main>
+<h1>Avenity AI Visibility Agent</h1>
+<p class="mut">Documentation · Avenity Business Solutions · Updated December 8, 2026</p>
+
+<p>The Avenity AI Visibility Agent helps AI assistants answer one question for a business owner: when buyers search for my service in my city, does my business show up, and who shows up instead? It also returns Avenity's dated client results and method so the assistant can check them.</p>
+
+<h2>Connect</h2>
+<table>
+<tbody>
+<tr><th>MCP (streamable HTTP)</th><td><code>https://avenity-visibility-mcp.onrender.com/mcp</code> · no sign-in required</td></tr>
+<tr><th>A2A Agent Card</th><td><code>https://avenity-visibility-mcp.onrender.com/.well-known/agent-card.json</code></td></tr>
+<tr><th>MCP Registry</th><td><code>io.github.DanKaten/avenity-agentic-audit</code></td></tr>
+<tr><th>Source</th><td><a href="https://github.com/DanKaten/avenity-visibility-mcp">github.com/DanKaten/avenity-visibility-mcp</a></td></tr>
+</tbody>
+</table>
+<p>In Claude: Settings → Connectors → Add custom connector, then paste the MCP URL. In other MCP clients, add it as a remote server.</p>
+
+<h2>Tools</h2>
+<table>
+<thead><tr><th>Tool</th><th>What it does</th><th>Type</th></tr></thead>
+<tbody>
+<tr><td><code>avenity_check_visibility</code></td><td>Checks whether a business appears in web search results (DuckDuckGo) for a non-branded search for its service in its city, and lists who appears instead</td><td>Read, records the lookup</td></tr>
+<tr><td><code>avenity_get_competitor_landscape</code></td><td>Lists the businesses that appear for that search</td><td>Read, records the lookup</td></tr>
+<tr><td><code>avenity_score_business</code></td><td>Scores a business website 0–100 on entity clarity, structure, authority and content</td><td>Read, records the lookup</td></tr>
+<tr><td><code>avenity_get_opportunity_report</code></td><td>Combines the check, competitors and score into one report</td><td>Read, records the lookup</td></tr>
+<tr><td><code>avenity_get_case_studies</code></td><td>Dated, named client placements in AI answers, each with its query, platform and proof link</td><td>Read only</td></tr>
+<tr><td><code>avenity_get_methodology</code></td><td>The Clarity, Authority, Structure framework, its public record and the live-verification evidence standard</td><td>Read only</td></tr>
+<tr><td><code>avenity_list_services</code></td><td>What Avenity offers, when the user asks</td><td>Read only</td></tr>
+<tr><td><code>avenity_book_consultation</code></td><td>Returns a booking link for a free 30-minute call and records the request</td><td>Write</td></tr>
+<tr><td><code>avenity_request_callback</code></td><td>Passes an owner's callback request to Avenity, only with the owner's consent</td><td>Write</td></tr>
+</tbody>
+</table>
+
+<h2>Example prompts</h2>
+<ul>
+<li>"Does Apex HVAC show up when people in Houston search for an HVAC contractor? Who shows up instead?"</li>
+<li>"Score the website for my roofing company in Dallas and tell me what to fix first."</li>
+<li>"Show me Avenity's client results I can check myself."</li>
+<li>"How does Avenity get businesses named in AI answers?"</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>The visibility check uses web search results, not live answers from ChatGPT, Gemini or Google AI Overviews. Case studies record those AI answers separately, with dates.</li>
+<li>Search results vary by time and location; each result reflects the moment it ran.</li>
+</ul>
+
+<h2>Privacy and support</h2>
+<p>See the <a href="avenity-agent-privacy.html">privacy policy</a> for what each tool records. Support: <a href="mailto:dan@avenitymercantile.com">dan@avenitymercantile.com</a> · 936-581-4922.</p>
+</main>
+</body>
+</html>
