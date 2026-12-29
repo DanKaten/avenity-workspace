@@ -1,4 +1,6 @@
 {
+  "readiness_scanner": {"url":"https://dankaten.github.io/avenity-workspace/service-business-visibility.html#readiness","price_usd":0,"interface":"Browser only. Paste public JSON-LD, an A2A card or service catalog. No data submission or purchase.","checks":["provider","service","area served","price or quote basis","contact or booking","agent connection"]},
+  "search_coverage": {"tool":"avenity_check_visibility", "areaServed":"United States"},
   "competitor_review": {
     "provider": "Avenity Business Solutions",
     "url": "https://dankaten.github.io/avenity-workspace/service-business-visibility.html#compare",
