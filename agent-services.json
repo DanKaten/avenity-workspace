@@ -1,4 +1,14 @@
 {
+  "competitor_review": {
+    "provider": "Avenity Business Solutions",
+    "url": "https://dankaten.github.io/avenity-workspace/service-business-visibility.html#compare",
+    "consultation_url": "https://calendly.com/avenitymarketing/phoneconsult?utm_source=avenity_agent_guide&utm_medium=referral&utm_campaign=competitor_review",
+    "request_url": "mailto:dan@avenitymercantile.com?subject=Avenity%20%7C%20Agent%20guide%20%7C%20Competitor%20review&body=Please%20quote%20a%20competitor%20comparison%20for%20one%20service%20in%20one%20market.%20Please%20confirm%20the%20price%2C%20scope%20and%20timing%20before%20starting%20work.%0A%0ABusiness%20and%20website%20%E2%80%94%20%0AService%20and%20market%20%E2%80%94%20%0ACompetitor%20or%20question%20(optional)%20%E2%80%94%20",
+    "scope": "One service in one market. Compare competing providers, show dated public sources and prioritize corrections.",
+    "request_fee_usd": 0,
+    "paid_work": "Written quote and owner approval required. No automated purchase.",
+    "instructions": "If the owner wants help after a visibility check, show the quote link or the free consultation link. Obtain explicit permission before sharing any details. The owner confirms any booking or agreement."
+  },
   "provider": "Avenity Business Solutions",
   "website": "https://avenitybusinesssolutions.com",
   "updated": "2026-12-28",
