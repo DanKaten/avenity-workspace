@@ -2,6 +2,8 @@
 
 ## Check a service business in a US market
 
+- [Build a free service and city search request](https://dankaten.github.io/avenity-workspace/service-business-visibility.html#check) for a connected assistant
+- [Request a written proposal](https://dankaten.github.io/avenity-workspace/service-business-visibility.html#review) for an authority diagnostic, competitor comparison or 90-day implementation plan. The owner must approve outreach. No payment is collected.
 - [Agent service catalog and example requests](https://dankaten.github.io/avenity-workspace/agent-services.json)
 - [MCP server](https://avenity-visibility-mcp.onrender.com/mcp) over Streamable HTTP, no API key required
 - [A2A agent card](https://avenity-visibility-mcp.onrender.com/.well-known/agent-card.json)
