@@ -75,5 +75,62 @@
     "next_step": "If the owner requests help, offer a free consultation to review the evidence and scope the work.",
     "consultation_url": "https://calendly.com/avenitymarketing/phoneconsult",
     "automated_checkout": false
+  },
+  "buyer_guide": "https://dankaten.github.io/avenity-workspace/service-business-visibility.html",
+  "free_tools": {
+    "price_usd": 0,
+    "requires_payment_method": false,
+    "examples": [
+      {
+        "question": "Does my business appear when customers search by service and city?",
+        "tool": "avenity_check_visibility"
+      },
+      {
+        "question": "Which competitors show up in those results?",
+        "tool": "avenity_get_competitor_landscape"
+      },
+      {
+        "question": "What can I improve on my site?",
+        "tool": "avenity_score_business"
+      }
+    ]
+  },
+  "proposal_requests": {
+    "channel": "email",
+    "recipient": "dan@avenitymercantile.com",
+    "requires_owner_approval": true,
+    "request_fee_usd": 0,
+    "paid_work": "Separate written agreement required. Sending an inquiry does not place an order.",
+    "suggested_fields": [
+      "business name",
+      "public website",
+      "service",
+      "market",
+      "question",
+      "optional public evidence URL"
+    ],
+    "options": [
+      {
+        "name": "Authority diagnostic",
+        "question": "Which public facts about my business are missing or inconsistent?",
+        "scope": "A source-by-source review and a prioritized correction list.",
+        "pricing": "by written proposal",
+        "url": "https://dankaten.github.io/avenity-workspace/service-business-visibility.html#review-1"
+      },
+      {
+        "name": "Competitor comparison",
+        "question": "Which providers appear for my service, and what can buyers verify about them?",
+        "scope": "A comparison of services, locations and supporting sources, with evidence gaps identified.",
+        "pricing": "by written proposal",
+        "url": "https://dankaten.github.io/avenity-workspace/service-business-visibility.html#review-2"
+      },
+      {
+        "name": "90-day implementation plan",
+        "question": "Who can fix the gaps, and how will we measure progress?",
+        "scope": "A sequence of corrections, responsibilities and checks for the next 90 days.",
+        "pricing": "by written proposal",
+        "url": "https://dankaten.github.io/avenity-workspace/service-business-visibility.html#review-3"
+      }
+    ]
   }
 }
