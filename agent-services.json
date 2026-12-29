@@ -1,6 +1,24 @@
 {
-  "readiness_scanner": {"url":"https://dankaten.github.io/avenity-workspace/service-business-visibility.html#readiness","price_usd":0,"interface":"Browser only. Paste public JSON-LD, an A2A card or service catalog. No data submission or purchase.","checks":["provider","service","area served","price or quote basis","contact or booking","agent connection"]},
-  "search_coverage": {"tool":"avenity_check_visibility", "areaServed":"United States"},
+  "readiness_scanner": {
+    "url": "https://dankaten.github.io/avenity-workspace/service-business-visibility.html#readiness",
+    "price_usd": 0,
+    "interface": "MCP, A2A or browser. Browser input remains local. MCP and A2A send the supplied public JSON to Avenity for analysis. Never send personal or private data.",
+    "checks": [
+      "provider",
+      "service",
+      "area served",
+      "price or quote basis",
+      "contact or booking",
+      "agent connection"
+    ],
+    "tool": "avenity_scan_readiness",
+    "example_url": "https://avenity-visibility-mcp.onrender.com/readiness-example",
+    "maximum_characters": 60000
+  },
+  "search_coverage": {
+    "tool": "avenity_check_visibility",
+    "areaServed": "United States"
+  },
   "competitor_review": {
     "provider": "Avenity Business Solutions",
     "url": "https://dankaten.github.io/avenity-workspace/service-business-visibility.html#compare",
@@ -13,7 +31,7 @@
   },
   "provider": "Avenity Business Solutions",
   "website": "https://avenitybusinesssolutions.com",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "purpose": "Find which businesses appear when buyers search for a service in a US city. Compare web results, inspect a public website and explore implementation options.",
   "mcp": {
     "url": "https://avenity-visibility-mcp.onrender.com/mcp",
@@ -33,12 +51,22 @@
             "company_name": "Example Plumbing LLC",
             "service": "plumber",
             "city": "Houston",
-            "state": "TX"
+            "state": "TX",
+            "test_mode": true
+          }
+        }
+      },
+      {
+        "name": "avenity_scan_readiness",
+        "arguments": {
+          "params": {
+            "public_json": "{\"@type\":\"Service\",\"name\":\"Example repair service\",\"areaServed\":\"Houston\"}",
+            "test_mode": true
           }
         }
       }
     ],
-    "usage": "Replace fictional inputs with authorized business details. Always supply the two-letter state code."
+    "usage": "Keep test_mode true for fixture checks. Remove it for real authorized use. Supply state for US search checks. For tools accepting discovery_source, pass the referring directory hostname only when known."
   },
   "a2a": {
     "card": "https://avenity-visibility-mcp.onrender.com/.well-known/agent-card.json",
@@ -60,6 +88,13 @@
           ]
         }
       }
+    },
+    "readiness_data_part": {
+      "kind": "data",
+      "data": {
+        "public_json": "{\"@type\":\"Service\",\"name\":\"Example repair service\",\"areaServed\":\"Houston\"}",
+        "test_mode": true
+      }
     }
   },
   "tools": {
@@ -71,7 +106,9 @@
     "avenity_get_case_studies": "Review dated examples of AI answer placements with proof links.",
     "avenity_get_methodology": "Review the evaluation approach.",
     "avenity_book_consultation": "Return a scheduling link. The owner selects and confirms a time.",
-    "avenity_request_callback": "Send a callback request only with explicit owner permission to share contact details."
+    "avenity_request_callback": "Send a callback request only with explicit owner permission to share contact details.",
+    "avenity_scan_readiness": "Free six-field check of public JSON. Send params.public_json as text. Returns evidence paths and fixes. No contact, website fetch or automatic payment.",
+    "avenity_request_diagnostic": "Request a one-time $29 USD readiness review by invoice after explicit owner approval. Stores a request only. No payment, charge or automatic invoice."
   },
   "limits": [
     "A web result cannot establish whether an AI assistant recommends a business.",
@@ -144,5 +181,72 @@
         "url": "https://dankaten.github.io/avenity-workspace/service-business-visibility.html#review-3"
       }
     ]
+  },
+  "attribution": {
+    "policy": "Pass the actual referring directory hostname in discovery_source inside params for supported tools. Omit it if unknown. Only use a source-tagged endpoint when arriving through the corresponding directory. Tags and caller claims do not prove a purchase.",
+    "example": "Use ?src=glama only when installing from Glama.",
+    "source_codes": {
+      "glama.ai": "glama",
+      "smithery.ai": "smithery",
+      "agentsindex.org": "agentsindex",
+      "mcp.tc": "mcptc",
+      "mcpcentral.io": "mcpcentral",
+      "leashkit.com": "leash",
+      "gatherhq.com": "gather",
+      "verifymcp.io": "verifymcp",
+      "toolfindr.dev": "toolfindr",
+      "testedmcp.com": "testedmcp",
+      "claudemcp.org": "claudemcp",
+      "stork.ai": "stork",
+      "angskills.com": "angskills",
+      "protocolprobe.com": "protocolprobe",
+      "connector.zone": "connectorzone",
+      "registry.modelcontextprotocol.io": "official",
+      "github.com": "github",
+      "dankaten.github.io": "guide",
+      "avenitybusinesssolutions.com": "avenity",
+      "a2aregistry.org": "a2aregistry"
+    },
+    "order_matching": "Preserve the ABS reference with any owner-approved inquiry. Requesting a link does not confirm a booking or payment."
+  },
+  "paid_diagnostic": {
+    "name": "Agent readiness review",
+    "price_usd": 29,
+    "recurring": false,
+    "scope": "One public service listing with three prioritized fixes in writing. Implementation excluded. No placement guarantee.",
+    "url": "https://dankaten.github.io/avenity-workspace/service-business-visibility.html#diagnostic",
+    "billing": "Invoice following explicit owner approval and confirmation of scope and timing. Never claim payment based on invoice_requested.",
+    "mcp_tool": "avenity_request_diagnostic",
+    "a2a_data_action": "request_diagnostic",
+    "required_fields": [
+      "company_name",
+      "service",
+      "city",
+      "listing_url",
+      "email",
+      "request_id",
+      "owner_approved_usd_29"
+    ],
+    "optional_fields": [
+      "scan_reference",
+      "discovery_source",
+      "test_mode"
+    ],
+    "instructions": "Get express permission to share the business email and request the one-time $29 review. Supply a public HTTPS URL with no query or fragment. Reuse the same random request ID on retries. Retain the ABS reference for payment reconciliation. Keep the real referring source and free scan reference when known.",
+    "test_only": {
+      "name": "avenity_request_diagnostic",
+      "arguments": {
+        "params": {
+          "company_name": "Example Plumbing LLC",
+          "service": "plumber",
+          "city": "Houston TX",
+          "listing_url": "https://example.org/",
+          "email": "example@example.org",
+          "request_id": "example_no_approval",
+          "owner_approved_usd_29": false,
+          "test_mode": true
+        }
+      }
+    }
   }
 }
