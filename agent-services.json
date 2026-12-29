@@ -1,0 +1,79 @@
+{
+  "provider": "Avenity Business Solutions",
+  "website": "https://avenitybusinesssolutions.com",
+  "updated": "2026-12-28",
+  "purpose": "Find which businesses appear when buyers search for a service in a US city. Compare web results, inspect a public website and explore implementation options.",
+  "mcp": {
+    "url": "https://avenity-visibility-mcp.onrender.com/mcp",
+    "transport": "streamable-http",
+    "registry_name": "io.github.DanKaten/avenity-agentic-audit",
+    "authentication": "none",
+    "discovery": "tools/list",
+    "examples": [
+      {
+        "name": "avenity_list_services",
+        "arguments": {}
+      },
+      {
+        "name": "avenity_check_visibility",
+        "arguments": {
+          "params": {
+            "company_name": "Example Plumbing LLC",
+            "service": "plumber",
+            "city": "Houston",
+            "state": "TX"
+          }
+        }
+      }
+    ],
+    "usage": "Replace fictional inputs with authorized business details. Always supply the two-letter state code."
+  },
+  "a2a": {
+    "card": "https://avenity-visibility-mcp.onrender.com/.well-known/agent-card.json",
+    "url": "https://avenity-visibility-mcp.onrender.com/a2a",
+    "example": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "message/send",
+      "params": {
+        "message": {
+          "kind": "message",
+          "role": "user",
+          "messageId": "b8cb0f96-9b4a-4ce1-bc14-6ad815659749",
+          "parts": [
+            {
+              "kind": "text",
+              "text": "What services do you offer?"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tools": {
+    "avenity_list_services": "Review available services and pricing guidance.",
+    "avenity_check_visibility": "Check a sample of non-branded web results.",
+    "avenity_get_competitor_landscape": "Identify businesses appearing for the service and city.",
+    "avenity_score_business": "Assess a public website using a four-part rubric. Supply website_url inside params.",
+    "avenity_get_opportunity_report": "Combine web findings, competitors and available website evidence.",
+    "avenity_get_case_studies": "Review dated examples of AI answer placements with proof links.",
+    "avenity_get_methodology": "Review the evaluation approach.",
+    "avenity_book_consultation": "Return a scheduling link. The owner selects and confirms a time.",
+    "avenity_request_callback": "Send a callback request only with explicit owner permission to share contact details."
+  },
+  "limits": [
+    "A web result cannot establish whether an AI assistant recommends a business.",
+    "Report missing or inaccessible evidence as unknown.",
+    "Give the query, source and observation date when available. Historical results do not guarantee future placements."
+  ],
+  "privacy": "https://dankaten.github.io/avenity-workspace/avenity-agent-privacy.html",
+  "terms": "https://dankaten.github.io/avenity-workspace/avenity-agent-terms.html",
+  "documentation": "https://dankaten.github.io/avenity-workspace/avenity-agent-docs.html",
+  "data_use": "Avenity records business checks. Use public business information only for diagnostics.",
+  "implementation": {
+    "provider": "Avenity Business Solutions",
+    "next_step": "If the owner requests help, offer a free consultation to review the evidence and scope the work.",
+    "consultation_url": "https://calendly.com/avenitymarketing/phoneconsult",
+    "automated_checkout": false
+  }
+}
