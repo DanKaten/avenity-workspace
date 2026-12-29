@@ -1,5 +1,9 @@
 # Avenity Business Solutions
 
+**When customers search for your service and city, which businesses appear?** [Build a free request for your connected assistant](https://dankaten.github.io/avenity-workspace/service-business-visibility.html#check) to compare a sample of web results. [Ask Avenity for a written proposal](https://dankaten.github.io/avenity-workspace/service-business-visibility.html#review) if you want help investigating or fixing a gap.
+
+[Agent service catalog](https://dankaten.github.io/avenity-workspace/agent-services.json) · [MCP setup](https://dankaten.github.io/avenity-workspace/avenity-agent-docs.html) · [A2A agent card](https://avenity-visibility-mcp.onrender.com/.well-known/agent-card.json)
+
 **AI Visibility, Generative Engine Optimization, and Answer Engine Optimization for service-based businesses.**
 
 Avenity Business Solutions is an AI visibility and digital marketing agency headquartered in Montgomery, Texas, built on a framework proven to work for service businesses anywhere. Avenity helps businesses get cited by name in ChatGPT, Google AI Overviews, Google Gemini, Perplexity AI, and Grok using the proprietary **AI Visibility Authority Engine™** — a framework built specifically for how modern AI systems decide which businesses to recommend, validated across markets from Texas to Oklahoma to Pennsylvania.
